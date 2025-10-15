@@ -1,0 +1,7 @@
+export default function Tag({ label }) {
+  return (
+    <span className="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium mr-2 mb-1">
+      {label}
+    </span>
+  );
+}
